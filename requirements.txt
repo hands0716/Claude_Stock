@@ -1,6 +1,6 @@
-streamlit>=1.32.0
-pandas>=2.0.0
-numpy>=1.26.0
-FinanceDataReader>=0.9.50
-yfinance>=0.2.40
-plotly>=5.20.0
+streamlit
+pandas
+numpy
+yfinance
+plotly
+finance-datareader
